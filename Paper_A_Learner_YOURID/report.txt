@@ -1,0 +1,17 @@
+Learner Success Desk Report
+- - - - - - - - - - - - - - 
+Accepted records: 5
+PASS: 4
+AT RISK: 1
+Distinct programmes: Cloud, Java-script, Python, is-the-programe-working
+Total fees: R1 750.00
+
+Accepted learner records:
+L101 | Amina Nkosi | Python | 82 | PASS | Standard | Follow-up: 2026-10-15
+L102 | Benjamin wa Nykdal | Python | 57 | AT RISK | Funded | Follow-up: 2026-10-17
+L103 | Carla Molefe | Cloud | 60 | PASS | Funded | Follow-up: 2026-10-19
+L109 | John Radebe | Java-script | 89 | PASS | Funded | Follow-up: 2026-12-17
+L111 | Dalitso Radebe | is-the-programe-working | 70 | PASS | Standard | Follow-up: 2026-12-17
+
+Rejected records:
+None
